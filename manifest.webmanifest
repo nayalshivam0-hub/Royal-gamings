@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "ROYAL GAMING",
+  "short_name": "ROYAL GAMING",
+  "description": "Play. Compete. Win. A neon arcade gaming experience.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b14",
+  "theme_color": "#080b14",
+  "icons": [
+    {
+      "src": "./royal-gaming-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./royal-gaming-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

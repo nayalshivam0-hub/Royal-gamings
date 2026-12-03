@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b14"><meta name="application-name" content="ROYAL GAMING"><link rel="manifest" href="manifest.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>ROYAL GAMING — Play. Compete. Win.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="royal-gaming-icon.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">S</span><span>ROYAL<span class="brand-accent"> GAMING</span><small>PLAY. COMPETE. WIN.</small></span></a>
+  <nav><a href="#games">Games</a><a href="#leaderboard">Leaderboard</a><a href="#rewards">Rewards</a></nav>
+  <div class="top-actions"><span class="online"><i></i> ONLINE</span><button class="btn btn-outline" id="openAuth">Sign in</button><button class="avatar" id="profileBtn" title="Profile">G</button></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><span></span> THE NEXT LEVEL STARTS HERE</div>
+    <h1>ENTER THE<br><em>ARENA.</em></h1>
+    <p>Challenge yourself, beat the leaderboard, and earn your place among the legends. Your game. Your rules.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#games">Explore games <b>↗</b></a><button class="btn btn-ghost" id="heroAuth">Join the community <span>＋</span></button></div>
+    <div class="hero-stats"><div><strong>03</strong><small>ARCADE GAMES</small></div><div><strong>∞</strong><small>CHANCES TO WIN</small></div><div><strong>24/7</strong><small>READY TO PLAY</small></div></div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-core"><span class="core-top">SG</span><span class="core-light"></span><span class="core-bottom">GAMING ARENA</span></div><div class="float-card fc-one"><span>✦</span><div><b>LEVEL UP</b><small>Every win counts</small></div></div><div class="float-card fc-two"><span>⚡</span><div><b>PLAY NOW</b><small>Be the champion</small></div></div><div class="art-label">#01 / YOUR ARENA</div></div>
+</section>
+<section class="ticker"><div> <span>✦</span> PLAY HARD <span>✦</span> STAY SHARP <span>✦</span> WIN BIG <span>✦</span> PLAY HARD <span>✦</span> STAY SHARP <span>✦</span> WIN BIG </div></section>
+<section class="section" id="games"><div class="section-head"><div><div class="eyebrow">CHOOSE YOUR CHALLENGE</div><h2>FEATURED <em>GAMES</em></h2></div><span class="section-note">PICK A GAME. MAKE YOUR MOVE.</span></div>
+  <div class="game-grid">
+    <article class="game-card game-tic"><div class="game-art"><span class="game-symbol">×<i>○</i></span><span class="game-tag">STRATEGY</span></div><div class="game-info"><div><h3>TIC TAC TOE</h3><p>Outsmart the computer in a classic showdown.</p></div><button class="play-btn" data-game="tic">PLAY <b>↗</b></button></div></article>
+    <article class="game-card game-memory"><div class="game-art"><span class="memory-symbol">▦</span><span class="game-tag">BRAIN</span></div><div class="game-info"><div><h3>MEMORY MATCH</h3><p>Flip the cards. Find every matching pair.</p></div><button class="play-btn" data-game="memory">PLAY <b>↗</b></button></div></article>
+    <article class="game-card game-reaction"><div class="game-art"><span class="reaction-symbol">⚡</span><span class="game-tag">ARCADE</span></div><div class="game-info"><div><h3>REACTION RUSH</h3><p>Test your reflexes and beat the clock.</p></div><button class="play-btn" data-game="reaction">PLAY <b>↗</b></button></div></article>
+  </div>
+</section>
+<section class="lower-grid">
+<section class="panel leaderboard" id="leaderboard"><div class="panel-head"><div><div class="eyebrow">TOP PLAYERS</div><h2>LEADERBOARD</h2></div><span class="live-pill">● LIVE SCORES</span></div><div class="leader-row leader-title"><span>RANK</span><span>PLAYER</span><span>POINTS</span></div><div id="leaderRows"></div></section>
+<section class="panel rewards" id="rewards"><div class="eyebrow">YOUR PROGRESS</div><h2>LEVEL UP<br><em>YOUR GAME.</em></h2><p>Play games to collect points. Your best scores are saved on this device.</p><div class="reward-score"><span>✦</span><div><small>YOUR TOTAL POINTS</small><strong id="totalPoints">000</strong></div></div><button class="btn btn-primary" id="rewardPlay">Start earning <b>↗</b></button><div class="reward-decoration">✧</div></section>
+</section>
+<footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>ROYAL<span class="brand-accent"> GAMING</span><small>PLAY. COMPETE. WIN.</small></span></a><span>© 2026 ROYAL GAMING. BUILT FOR PLAYERS.</span><span class="footer-status"><i></i> ALL SYSTEMS READY</span></footer>
+</main>
+<div class="modal-backdrop" id="gameModal"><div class="modal game-modal"><button class="close" data-close>×</button><div class="eyebrow">ARCADE MODE</div><h2 id="gameTitle">GAME</h2><div id="gameArea"></div></div></div>
+<div class="modal-backdrop" id="authModal"><div class="modal auth-modal"><button class="close" data-close>×</button><div class="eyebrow">WELCOME TO THE ARENA</div><h2 id="authTitle">PLAYER <em>LOGIN</em></h2><form id="authForm"><label>PLAYER NAME<input id="playerName" placeholder="Enter your gamer name" maxlength="18" required></label><label>ACCESS PIN<input id="playerPin" type="password" placeholder="Choose a 4+ digit PIN" minlength="4" required></label><button class="btn btn-primary full" type="submit" id="authSubmit">Enter arena ↗</button></form><p class="fine-print">Demo account stored only in this browser. No real payment or online account system.</p></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script><script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(console.error)); }</script>
+</body></html>
